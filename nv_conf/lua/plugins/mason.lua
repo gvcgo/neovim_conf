@@ -43,7 +43,7 @@ return {
 						unusedparams = true,
 						ST1003 = false,
 					},
-					staticcheck = true,
+					staticcheck = false,
 				},
 			},
 		})
