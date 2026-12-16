@@ -11,7 +11,8 @@ coding environment out of the box:
   incremental symbol renaming, and fast blink.cmp completion, all wired into
   treesitter text objects.
 - **AI coding agent** — first-class integration with the
-  [Oh My Pi](https://github.com/can1357/oh-my-pi) coding agent via pi-nvim.
+  [Oh My Pi](https://github.com/can1357/oh-my-pi) coding agent via
+  [agent-buffer.nvim](https://github.com/pyman666/agent-buffer.nvim).
 - **Git & code quality** — gitsigns, gitlinker, diffview-plus, grug-far,
   conform.nvim, and TODO comment highlighting.
 - **Looks & feel** — Everforest colorscheme, nerdfont icons, and a curated set of
@@ -70,6 +71,9 @@ nvim
 When `OMP_PROFILE` is set, the Oh My Pi integration runs
 `omp --profile your-profile`. If it is unset, it runs `omp` without a profile.
 
+The OMP terminal runs in the left sidebar as an unlisted buffer, so it does not
+appear in bufferline or the buffer list.
+
 ## Post-Install(tree-sitter plugins needed by this project)
 
 ```bash
@@ -123,14 +127,14 @@ alias OffProxy="unset http_proxy;unset https_proxy"
 | `<A-k>` (visual) | move selected block up | `plugins/move.lua` |
 | `<A-h>` (visual) | move selected block left | `plugins/move.lua` |
 | `<A-l>` (visual) | move selected block right | `plugins/move.lua` |
-| `<leader>.` (normal/visual/terminal) | Toggle Oh My Pi | `plugins/pi-nvim.lua` |
-| `<C-S-o>` (normal/visual) | Jump to OMP terminal | `plugins/pi-nvim.lua` |
-| `<C-S-o>` (terminal) | Jump to editor buffer | `plugins/pi-nvim.lua` |
-| `<leader>aa` (normal/visual) | Pi: Open dialog | `plugins/pi-nvim.lua` |
-| `<leader>af` (normal) | Pi: Send file | `plugins/pi-nvim.lua` |
-| `<leader>as` (visual) | Pi: Send selection | `plugins/pi-nvim.lua` |
-| `<leader>ab` (normal) | Pi: Send buffer | `plugins/pi-nvim.lua` |
-| `<leader>ao` (normal) | Pi: List sessions | `plugins/pi-nvim.lua` |
+| `<leader>.` (normal/visual/terminal) | Toggle Oh My Pi | `plugins/agent-buffer.lua` |
+| `<C-S-o>` (normal/visual) | Jump to OMP terminal | `plugins/agent-buffer.lua` |
+| `<C-S-o>` (terminal) | Jump to editor buffer | `plugins/agent-buffer.lua` |
+| `<leader>aa` (normal/visual) | Pi: Open dialog | `plugins/agent-buffer.lua` |
+| `<leader>af` (normal) | Pi: Send file | `plugins/agent-buffer.lua` |
+| `<leader>as` (visual) | Pi: Send selection | `plugins/agent-buffer.lua` |
+| `<leader>ab` (normal) | Pi: Send buffer | `plugins/agent-buffer.lua` |
+| `<leader>ao` (normal) | Pi: List sessions | `plugins/agent-buffer.lua` |
 | `<leader>f` (normal) | find files | `plugins/fzf.lua` |
 | `<leader>t` (normal) | Search TODOs in current buffer | `plugins/fzf.lua` |
 | `<leader>T` (normal) | Search TODO comments in project | `plugins/fzf.lua` |
@@ -247,7 +251,8 @@ alias OffProxy="unset http_proxy;unset https_proxy"
 - [nvim-treesitter-textobjects](https://github.com/nvim-treesitter/nvim-treesitter-textobjects) - Treesitter text objects
 - [todo-comments.nvim](https://github.com/alexmozaidze/tree-comment.nvim) - Highlight TODO comments
 - [move.nvim](https://github.com/hinell/move.nvim) - Move lines and blocks with Alt+direction keys
-- [pi-nvim](https://github.com/carderne/pi-nvim) - Bridge between pi coding agent and Neovim
+- [agent-buffer.nvim](https://github.com/pyman666/agent-buffer.nvim) - Terminal agent buffer integration for Neovim
+- [~~pi-nvim~~](https://github.com/carderne/pi-nvim) - Bridge between pi coding agent and Neovim (disabled)
 - [~~opencode.nvim~~](https://github.com/nickjvandyke/opencode.nvim) - AI-powered coding assistant
 - [~~dsh.nvim~~](https://github.com/AlbinZhu/dsh.nvim) - DeepSeek Harness (dsh) coding agent integration
 
