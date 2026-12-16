@@ -331,6 +331,7 @@ end
 
 return {
 	"carderne/pi-nvim",
+	enabled = false,
 	event = "VeryLazy",
 	dependencies = {
 		"nvim-lua/plenary.nvim",
